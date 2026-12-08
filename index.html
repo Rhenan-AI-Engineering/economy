@@ -46,7 +46,7 @@
 <body>
 <div class="wrap">
   <h1>Suíte PRECARTÓRIO e SplitShield</h1>
-  <p class="sub">Ambiente de testes das três aplicações. Escolha uma e experimente as telas.</p>
+  <p class="sub">Ambiente de testes das duas aplicações. Escolha uma e experimente as telas.</p>
 
   <div class="notice" role="note">
     <strong>Acesso restrito.</strong> Ao abrir uma aplicação, o navegador pede <strong>usuário e senha</strong>
@@ -85,13 +85,6 @@
                'Ver o bloqueio preventivo SUS agir em ativos de saúde',
                'Calcular a atualização (manual e trifásico) e ver a carteira'],
       dados: 'CNPJ 12.345.678/0001-95 · CPF 529.982.247-25 · CNJ 1234567-86.2019.8.26.0100' },
-    { id: 'proposta', nome: 'preca-proposta', desc: 'Diligência de precatórios e RPVs.',
-      pergunta: '“Este processo está documentado e qual é o risco preliminar?”',
-      testes: ['Cadastrar organização e processo (CNJ com máscara manual)',
-               'Registrar documento e ver o hash SHA-256 calculado no navegador',
-               'Classificar o risco com revisor humano e medir a prontidão documental',
-               'Verificar a integridade do Compliance Ledger'],
-      dados: 'CNPJ 11.222.333/0001-81 · CNJ 2345678-18.2018.4.01.3400 · valor de face 150000.50' },
     { id: 'splitaudit', nome: 'splitaudit', desc: 'Validação tributária CBS/IBS (split payment).',
       pergunta: '“O tributo informado está correto e consigo provar a decisão?”',
       testes: ['Validar uma transação: base 1000, CBS 90 e IBS 10 (aprovada) ou 90,01 (divergente)',
