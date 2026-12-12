@@ -1,16 +1,16 @@
 {
-  "atualizado_em": "2026-12-12T11:01:48+0000",
+  "atualizado_em": "2026-12-12T14:34:00+0000",
   "apps": [
     {
       "id": "original",
       "port": 8000,
-      "url": "https://fresh-marion-testimony-largely.trycloudflare.com/",
+      "url": "",
       "online": true
     },
     {
       "id": "splitaudit",
       "port": 8002,
-      "url": "https://frontpage-frames-ballot-assigned.trycloudflare.com/",
+      "url": "https://instrumental-gmt-charm-multiple.trycloudflare.com/",
       "online": true
     }
   ]
