@@ -1,16 +1,16 @@
 {
-  "atualizado_em": "2026-12-12T14:34:00+0000",
+  "atualizado_em": "2026-12-12T14:57:52+0000",
   "apps": [
     {
       "id": "original",
       "port": 8000,
-      "url": "",
+      "url": "https://woods-particularly-cultures-ever.trycloudflare.com/",
       "online": true
     },
     {
       "id": "splitaudit",
       "port": 8002,
-      "url": "https://instrumental-gmt-charm-multiple.trycloudflare.com/",
+      "url": "https://shared-different-always-actual.trycloudflare.com/",
       "online": true
     }
   ]
