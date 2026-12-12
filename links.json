@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-12T08:58:18+00:00",
+  "atualizado_em": "2026-12-12T09:00:18+00:00",
   "apps": [
     {
       "id": "original",
-      "url": "https://doctrine-metres-arizona-cloud.trycloudflare.com",
-      "online": true
+      "url": "",
+      "online": false
     },
     {
       "id": "proposta",
