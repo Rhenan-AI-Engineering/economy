@@ -1,14 +1,19 @@
 {
-  "atualizado_em": "2026-12-04T00:25:37+00:00",
+  "atualizado_em": "2026-12-12T08:51:59+00:00",
   "apps": [
     {
       "id": "original",
-      "url": "https://reviewer-memorial-define-hour.trycloudflare.com",
+      "url": "https://punch-benchmark-module-penguin.trycloudflare.com",
+      "online": true
+    },
+    {
+      "id": "proposta",
+      "url": "https://prospects-admit-keen-email.trycloudflare.com",
       "online": true
     },
     {
       "id": "splitaudit",
-      "url": "https://charleston-textiles-sends-hartford.trycloudflare.com",
+      "url": "https://pal-clinton-rna-discipline.trycloudflare.com",
       "online": true
     }
   ]
