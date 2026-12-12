@@ -1,1 +1,20 @@
-{"atualizado_em":"2026-12-12T09:56:23+00:00","apps":[{"id":"original","url":"https://sustained-molecules-adaptation-off.trycloudflare.com/","online":true},{"id":"proposta","url":"https://sie-finish-seeker-saw.trycloudflare.com/","online":true},{"id":"splitaudit","url":"https://casual-asset-homes-later.trycloudflare.com/","online":true}]}
+{
+  "atualizado_em": "2026-12-12T09:57:31+00:00",
+  "apps": [
+    {
+      "id": "original",
+      "url": "",
+      "online": false
+    },
+    {
+      "id": "proposta",
+      "url": "",
+      "online": false
+    },
+    {
+      "id": "splitaudit",
+      "url": "https://guild-oaks-located-cosmetic.trycloudflare.com",
+      "online": true
+    }
+  ]
+}
