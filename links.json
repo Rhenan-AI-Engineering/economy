@@ -1,20 +1,20 @@
 {
-  "atualizado_em": "2026-12-12T08:56:43+00:00",
+  "atualizado_em": "2026-12-12T08:58:18+00:00",
   "apps": [
     {
       "id": "original",
-      "url": "https://grown-cat-announced-merchant.trycloudflare.com",
+      "url": "https://doctrine-metres-arizona-cloud.trycloudflare.com",
       "online": true
     },
     {
       "id": "proposta",
-      "url": "https://spirits-detect-integrating-gsm.trycloudflare.com",
-      "online": true
+      "url": "",
+      "online": false
     },
     {
       "id": "splitaudit",
-      "url": "https://hill-twin-arizona-brilliant.trycloudflare.com",
-      "online": true
+      "url": "",
+      "online": false
     }
   ]
 }
