@@ -1,16 +1,16 @@
 {
-  "atualizado_em": "2026-12-12T15:15:14+0000",
+  "atualizado_em": "2026-12-14T16:02:29+0000",
   "apps": [
     {
       "id": "original",
       "port": 8000,
-      "url": "https://levy-val-dam-demo.trycloudflare.com/",
+      "url": "https://tunes-lighter-life-outcome.trycloudflare.com/",
       "online": true
     },
     {
       "id": "splitaudit",
       "port": 8002,
-      "url": "https://thin-mitchell-attractive-lines.trycloudflare.com/",
+      "url": "https://highways-sections-criterion-album.trycloudflare.com/",
       "online": true
     }
   ]
